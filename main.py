@@ -58,3 +58,11 @@ a = 10.04
 b = int(a) # float to integer
 print(b)
 print(type(b))
+
+'''naming convension in python 
+
+1. Spaces are not allowed in variable names.
+2. Special characters are not allowed, except the underscore (_).
+3. Python keywords such as if, for, and class cannot be used as variable names.
+4. Python is case-sensitive. 
+5. A variable name cannot start with a number.'''
