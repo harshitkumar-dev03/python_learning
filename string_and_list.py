@@ -38,4 +38,29 @@ print(name[::-1])
 #methods in string
 name = "harshit"
 print(name.capitalize())
-print(name.upper())
+print(name.upper())     #.........etc
+
+# Strings are immutable              **********
+
+
+
+# List in python  --> collectio of diffrent type of data types
+# mainly lists  are mutable can be change
+
+
+l1 = [2,34,45,67,89,"harry"]
+print(l1)
+
+#indexing in list
+print(l1[0])
+print(l1[0:4])
+print(l1[::-1])
+
+# methods in list 
+
+l1.append(23)
+l1.count(2)
+l1.insert(2,3)
+l1.pop(2)
+l1.remove(67)
+print(l1)

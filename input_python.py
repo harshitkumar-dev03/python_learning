@@ -5,3 +5,4 @@ name = input("Enter your name  : ")
 
 print (name)
 print(int(name) + 6)
+       
