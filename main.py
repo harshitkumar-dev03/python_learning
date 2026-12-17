@@ -50,14 +50,15 @@ print(b)
 print(type(b))
 
 a = 10
-b= float(a) # integer to float
+b= float(a) # integer to floating point number
 print(b)
 print(type(b))
 
-a = 10.04
-b = int(a) # float to integer
-print(b)
-print(type(b))
+c = 10.04
+d = int(c) # float to integer
+print(d)
+print(type(d))
+
 
 '''naming convension in python 
 
@@ -65,4 +66,4 @@ print(type(b))
 2. Special characters are not allowed, except the underscore (_).
 3. Python keywords such as if, for, and class cannot be used as variable names.
 4. Python is case-sensitive. 
-5. A variable name cannot start with a number.'''
+5. A variable name cannot start with a number.''' 
