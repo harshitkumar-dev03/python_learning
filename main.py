@@ -27,4 +27,34 @@ print(flag) # this is boolean
 b = None 
 print (b)
 
+#concatenation in python --> combining two or more string 
 
+first_name = "kartik"
+last_name = "harshit"
+print (first_name + " " + last_name)
+
+
+# typecasting --> convert one data type to another data type
+
+# integer to string
+
+a = 5
+b = str(a)
+print(b)
+print(type(b))
+
+
+a = "100"
+b = int(a) # String to integer
+print(b)
+print(type(b))
+
+a = 10
+b= float(a) # integer to float
+print(b)
+print(type(b))
+
+a = 10.04
+b = int(a) # float to integer
+print(b)
+print(type(b))
