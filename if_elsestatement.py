@@ -65,3 +65,5 @@ match day:
         print("wednesday")
     case 5:
         print("thursday")
+    case _:
+        print("friday")

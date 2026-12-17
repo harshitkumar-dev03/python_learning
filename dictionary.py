@@ -14,8 +14,9 @@ print(name,marks)
 
 print(marks["harshit"])
 print(name.get("name"))
-print(name.pop("class"))
+print(name.pop("class"))        # methods of dictionary
 print(name.items())
 print(name.keys())
 print(name.values())
+
 print(name)
